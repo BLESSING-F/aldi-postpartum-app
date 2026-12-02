@@ -11,7 +11,7 @@ A hackathon prototype that helps women 6 weeks to 12 months after giving birth d
 
 ## Result
 
-**Shared 3rd place (one of three 3rd-place teams) out of 49 teams** at TODO: hackathon name, a women's AI hackathon focused on women's health. Built by a team of four (see [Team](#team)).
+**Shared 3rd place (one of three 3rd-place teams) out of 49 teams** at Women Who AI Buildathon × Lovable (15 November 2026), a women's AI hackathon focused on women's health. Built by a team of four (see [Team](#team)).
 
 Live demo (published from this repository): https://design-continuation-studio.lovable.app
 
