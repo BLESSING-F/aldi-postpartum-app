@@ -79,10 +79,10 @@ The dev server also loads the sky's cloud and orb textures from the published ap
 
 | Name | Role |
 |---|---|
-| Feruza | Frontend and website design (this repository) |
-| Marzhan | Backend, and connecting the pieces of the project |
-| Dilyara | Concept and the voice agent |
-| Aizere | 3D model, and the dataset that made the model multilingual |
+| Feruza Shamshimetova | Frontend and website design (this repository) |
+| Marzhan Mamatova | Backend, and connecting the pieces of the project |
+| Dilyara Vakhitova | Concept and the voice agent |
+| Aizere Dayletbayeva | 3D model, and the dataset that made the model multilingual |
 
 **My part:** I built the frontend and designed the website: the patient screens, the living-sky look, the quote-backed card UI, the doctor cabinet and the demo mode.
 
